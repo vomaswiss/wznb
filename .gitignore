@@ -1,0 +1,8 @@
+# Entwurfsmaterial: wird von der App nicht gebraucht und waere ueber
+# GitHub Pages oeffentlich abrufbar (ca. 8 MB).
+design-references/
+
+# Betriebssystem-Reste
+.DS_Store
+Thumbs.db
+desktop.ini
