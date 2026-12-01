@@ -75,7 +75,7 @@ const ICONS = {
   more: '<circle cx="5" cy="12" r="1.5" fill="currentColor" stroke="none"/><circle cx="12" cy="12" r="1.5" fill="currentColor" stroke="none"/><circle cx="19" cy="12" r="1.5" fill="currentColor" stroke="none"/>',
   crate: '<rect x="2.8" y="9.2" width="18.4" height="11.4" rx="1.8"/><path d="M2.8 14.9h18.4M9.1 9.2v11.4M14.9 9.2v11.4"/><path d="M6.2 9.2V5.6a1 1 0 0 1 1-1h1.4a1 1 0 0 1 1 1v3.6M14.4 9.2V5.6a1 1 0 0 1 1-1h1.4a1 1 0 0 1 1 1v3.6"/>',
   keg: '<path d="M7.2 3.4h9.6M7.2 20.6h9.6"/><path d="M7.6 3.4C6 5.8 5.2 8.5 5.2 12s.8 6.2 2.4 8.6"/><path d="M16.4 3.4C18 5.8 18.8 8.5 18.8 12s-.8 6.2-2.4 8.6"/><path d="M4.8 8.8h14.4M4.8 15.2h14.4"/>',
-  bottle: '<path d="M9.9 2.6h4.2v2.1c0 1.3 1.9 2.3 1.9 4.5v10a2 2 0 0 1-2 2H10a2 2 0 0 1-2-2v-10c0-2.2 1.9-3.2 1.9-4.5z"/><path d="M8 12.4h8"/>',
+  bread: '<path d="M3.6 12.6a8.4 8.4 0 0 1 16.8 0v4.6a2.2 2.2 0 0 1-2.2 2.2H5.8a2.2 2.2 0 0 1-2.2-2.2z"/><path d="m8.6 8.4-1.5 2.8M12 7.6v3.2m3.4-2.8 1.5 2.8"/>',
   dice: '<rect x="3.4" y="3.4" width="17.2" height="17.2" rx="3.6"/><circle cx="8.3" cy="8.3" r="1.35" fill="currentColor" stroke="none"/><circle cx="15.7" cy="8.3" r="1.35" fill="currentColor" stroke="none"/><circle cx="12" cy="12" r="1.35" fill="currentColor" stroke="none"/><circle cx="8.3" cy="15.7" r="1.35" fill="currentColor" stroke="none"/><circle cx="15.7" cy="15.7" r="1.35" fill="currentColor" stroke="none"/>',
   mug: '<path d="M4.6 6.2h11v12.1a1.8 1.8 0 0 1-1.8 1.8H6.4a1.8 1.8 0 0 1-1.8-1.8z"/><path d="M15.6 8.6h2a2.6 2.6 0 0 1 0 5.2h-2"/><path d="M8 9.6v6.6M12.2 9.6v6.6"/><path d="M4.6 6.2c.6-1.8 2.2-2.6 5.5-2.6s4.9.8 5.5 2.6"/>',
   mugs: '<path d="M2.3 9.1h7.4v9.3a1.6 1.6 0 0 1-1.6 1.6H3.9a1.6 1.6 0 0 1-1.6-1.6z"/><path d="M9.7 11h.7a1.9 1.9 0 0 1 0 3.8h-.7"/><path d="M2.3 9.1c.4-1.4 1.6-2 3.7-2s3.3.6 3.7 2"/><path d="M13.5 5.9h7.4v9.3a1.6 1.6 0 0 1-1.6 1.6h-4.2a1.6 1.6 0 0 1-1.6-1.6z"/><path d="M20.9 7.8h.6a1.9 1.9 0 0 1 0 3.8h-.6"/><path d="M13.5 5.9c.4-1.4 1.6-2 3.7-2s3.3.6 3.7 2"/>',
@@ -219,8 +219,8 @@ const ART = {
   </svg>`
 };
 
-const KIND_ICON = { 'Kiste Bier': 'crate', 'Fass Bier': 'keg', 'Alkoholfreie Getränke': 'bottle', 'Sonstiges': 'gift' };
-const KIND_SHORT = { 'Kiste Bier': 'Kiste', 'Fass Bier': 'Fass', 'Alkoholfreie Getränke': 'Alkoholfrei', 'Sonstiges': 'Sonstiges' };
+const KIND_ICON = { 'Kiste Bier': 'crate', 'Fass Bier': 'keg', 'Vesper': 'bread', 'Sonstiges': 'gift' };
+const KIND_SHORT = { 'Kiste Bier': 'Kiste', 'Fass Bier': 'Fass', 'Vesper': 'Vesper', 'Sonstiges': 'Sonstiges' };
 const kindIcon = k => KIND_ICON[k] || 'gift';
 const kindShort = k => KIND_SHORT[k] || String(k || '').split(' ')[0];
 
@@ -415,7 +415,7 @@ function donations() {
 const KINDS = [
   { v: 'Kiste Bier', ic: 'crate', label: 'Kiste Bier' },
   { v: 'Fass Bier', ic: 'keg', label: 'Fass Bier' },
-  { v: 'Alkoholfreie Getränke', ic: 'bottle', label: 'Alkoholfrei' }
+  { v: 'Vesper', ic: 'bread', label: 'Vesper' }
 ];
 
 function donationForm() {
